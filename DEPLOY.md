@@ -6,6 +6,7 @@ GitHub Pages: `main` 브랜치 루트 → https://aiuser074.github.io/table-kit/
 - `index.html` — 목록
 - `a1/`, `a2/` … — 앱 한 개씩 (`aN/index.html` 한 파일)
 - `a1/r/`, `a2/r/` … — 낭독 대본 허브(`aN/r/index.html`). 목록(index.html)에 링크하지 않는다 — 설정서 뒤 「낭독 대본」 QR 1개로만 들어온다.
+- `a3/` 괴도 에이프릴 — `a3/` = 도라쿠 역 조회 앱(목록에 링크 없음, 설정서 QR로만), `a3/e/` = 엔딩 리더 + 점수, `a3/r/` = 도입 낭독. 목록 A3 카드에는 「엔딩」·「낭독」 두 링크만.
 - `kit.json` — 사이트 공용 salt · PBKDF2 반복 수 (공개 정보)
 - `tools/` — 빌드 도구 (`mmkit.py`, `site_loader.js`, `site_shell.html`, `inflate.js`, 낭독 허브 `mmhub.py` · `hub.js` · `hub.css`)
 - `robots.txt`, `.nojekyll`
@@ -18,6 +19,9 @@ GitHub Pages: `main` 브랜치 루트 → https://aiuser074.github.io/table-kit/
 ```sh
 python3 -I /home/claude/arthur/app/build_app.py --site /home/claude/table-kit/a1/index.html
 python3 -I /home/claude/ajaku/app/build_app.py  --site /home/claude/table-kit/a2/index.html
+```
+```sh
+python3 -I /home/claude/april/web/build.py   # a3 (괴도 에이프릴): a3/ 조회 앱 · a3/r/ 낭독 · a3/e/ 엔딩 — 설명 /home/claude/april/web/SPEC.md
 ```
 (옵션 없이 실행하면 예전처럼 아티팩트용 `app/index.html`만 만든다. 아자는 이때 `app/data.json`도 새로 쓰므로 **아티팩트 빌드 → `--site`** 순서로.)
 `--site`는 앱 페이지와 함께 **낭독 허브 `aN/r/index.html`** 도 만든다:
@@ -37,6 +41,7 @@ MM_APP="$S/a2/?test=1" python3 /home/claude/ajaku/app/test/test_resume.py
 MM_APP="$S/a2/?test=1" python3 /home/claude/ajaku/app/test/test_fuzz.py 300
 MM_SITE_FILE=/home/claude/table-kit/a2/index.html MM_APP="$S/a2/?test=1" python3 /home/claude/ajaku/app/test/test_graph.py
 ```
+a3: `python3 /home/claude/april/web/test/test_a3.py` (조회 키 전부 · 기본 응답 300 · 동명 · 보상 1번 · 잠금 · 엔딩 입력 조합 전부 · 낭독 줄 대조 · 평문 유출)
 잠금 흐름 점검(목록 · 비밀번호 화면 · 오답 거부 · 새로고침 유지 · 메뉴 「잠금」): `/home/claude/tk_verify/verify_site.py`
 낭독 허브 점검(잠금 · 공용 잠금 · 목록 · 대본 줄 대조 · 내 캐릭터 · 글자 크기 · 내 다음 줄 · 위치 기억 · 가로 넘침 · 평문 유출 표본 100줄): `/home/claude/tk_verify/verify_hub.py`
 

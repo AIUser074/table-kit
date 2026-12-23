@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#17141d">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>괴도 에이프릴과 일곱 명의 탐정들 · 낭독 대본</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" crossorigin="anonymous">
+<style>/* 낭독 대본 허브 — 화면 모양만(대본 내용 없음). 색은 hub.js 가 작품 테마로 --bg … 를 채운다 */
+:root{--bg:#15110e;--bg2:#1f1915;--bg3:#2a221c;--line:#3a3028;--ink:#f1e8d6;--mute:#a8987f;--gold:#d2a351;--r:14px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Pretendard Variable,Pretendard,system-ui,sans-serif;font-size:16px;line-height:1.5;overflow-x:clip;overscroll-behavior-y:none}
+body{min-height:100vh;word-break:keep-all;overflow-wrap:anywhere}
+button{all:unset;box-sizing:border-box;cursor:pointer;font:inherit;color:inherit}
+.grow{flex:1;min-width:0}
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:8px;padding:calc(8px + env(safe-area-inset-top)) 10px 8px 12px;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .tt{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.2}
+.top .tt small{font-size:11.5px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top .tt b{font-size:18px;font-weight:800;color:var(--gold);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ib{display:inline-flex;align-items:center;justify-content:center;min-width:44px;height:40px;padding:0 8px;border-radius:10px;background:var(--bg3);border:1px solid var(--line);font-weight:800;font-size:15px}
+.ib:active{transform:scale(.96)}
+.back{min-width:40px;font-size:18px}
+.fs{display:flex;gap:6px;flex:none}
+.wrap{max-width:560px;margin:0 auto;padding:12px 12px calc(96px + env(safe-area-inset-bottom))}
+/* 목록 */
+.cont{display:flex;align-items:center;gap:12px;width:100%;padding:14px 16px;margin:4px 0 14px;border-radius:var(--r);background:var(--gold);color:var(--bg);font-weight:800}
+.cont .pl{font-size:20px}.cont small{display:block;font-size:12.5px;opacity:.8}.cont b{display:block;font-size:19px}
+.list{display:flex;flex-direction:column;gap:8px}
+.it{display:flex;align-items:center;gap:10px;width:100%;padding:14px;border-radius:var(--r);background:var(--bg2);border:1px solid var(--line)}
+.it:active{background:var(--bg3)}
+.it.last{border-color:var(--gold)}
+.it .n{flex:none;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:var(--bg3);font-weight:800;font-size:14px}
+.it.last .n{background:var(--gold);color:var(--bg)}
+.it b{font-size:17px;font-weight:700}
+.it .mk{flex:none;font-size:12px;font-weight:800;color:var(--gold)}
+.it .mc{flex:none;font-size:12px;color:var(--mute);padding:2px 7px;border-radius:7px;background:var(--bg3)}
+.it .go{flex:none;color:var(--mute)}
+/* 내 캐릭터 */
+.pick{margin:6px 0 10px;padding:10px;border-radius:var(--r);background:var(--bg2);border:1px solid var(--line)}
+.v-list .pick{margin-top:18px}
+.pick .lab{font-size:12.5px;font-weight:800;color:var(--mute);margin:0 0 6px 2px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips.roles{margin-top:8px;align-items:center}
+.lab2{font-size:12px;font-weight:800;color:var(--mute);margin:0 2px 0 2px}
+.chip{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:3px 11px 3px 6px;border-radius:999px;background:var(--bg3);border:2px solid transparent;font-weight:700;font-size:14.5px;white-space:nowrap}
+.chip.sm{min-height:30px;padding:2px 10px;font-size:13px;color:var(--c)}
+.chip.on{border-color:var(--c);background:color-mix(in srgb,var(--c) 38%,var(--bg3));color:var(--ink)}
+.dot{display:inline-block;width:14px;height:14px;border-radius:50%;flex:none;border:1.5px solid rgba(255,255,255,.35)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.tag{font-size:12.5px;padding:4px 9px;border-radius:999px;border:1px solid var(--line);color:var(--mute)}
+@keyframes hflash{0%{box-shadow:0 0 0 3px var(--gold)}100%{box-shadow:0 0 0 0 transparent}}
+.flash{animation:hflash 1.1s ease-out}
+/* 대본 */
+.script{--fs:18px;margin:6px 0}
+.ln{margin:0 0 .5em;padding:.45em .7em .5em .75em;border-radius:12px;background:var(--bg2);border-left:5px solid var(--c,#777);transition:opacity .15s}
+.ln .who{display:flex;align-items:center;gap:6px;font-size:max(12px,calc(var(--fs) * .7));font-weight:800;color:var(--name,var(--c));line-height:1.35;margin-bottom:2px}
+.ln .who .dot{width:.95em;height:.95em}
+.ln .who .rd{color:var(--mute);font-weight:600}
+.ln .tx{white-space:pre-wrap;font-size:var(--fs);line-height:1.7}
+.ln.narr{background:transparent;border-left-color:var(--c)}
+.ln.narr .tx{color:var(--narr,#e5ddcf)}
+.ln.guide{background:color-mix(in srgb,var(--gold) 10%,var(--bg2));border-left-style:dashed}
+.picked .ln{opacity:.4}
+.picked .ln.me{opacity:1;border-left-width:9px;background:color-mix(in srgb,var(--c) 22%,var(--bg2));box-shadow:0 0 0 1.5px color-mix(in srgb,var(--c) 70%,transparent)}
+.picked .ln.me .who .rd{color:var(--ink)}
+.sh{font-weight:800;font-size:calc(var(--fs) * .95);color:var(--gold);margin:1.1em 0 .5em}
+.sh.c{text-align:center}
+hr.sep{border:0;border-top:1px dashed var(--line);margin:1em 0}
+.note{white-space:pre-wrap;font-size:calc(var(--fs) * .9);margin:0 0 .6em}
+.offbox{white-space:pre-wrap;font-size:calc(var(--fs) * .88);margin:0 0 .6em;padding:.55em .75em;border-radius:10px;background:#20343c;border:1px solid #33535f}
+.picked .note,.picked .offbox{opacity:.6}
+.end{margin:18px 0 0;text-align:center;font-size:13px;color:var(--mute);letter-spacing:.2em}
+.nextme{position:fixed;right:12px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:30;display:inline-flex;align-items:center;gap:7px;height:50px;padding:0 16px;border-radius:999px;background:var(--bg3);border:2px solid var(--c,var(--gold));font-weight:800;font-size:16px;box-shadow:0 6px 18px rgba(0,0,0,.45)}
+.nextme small{font-size:12px;min-width:20px;height:20px;padding:0 6px;border-radius:10px;display:inline-grid;place-items:center;background:var(--c,var(--gold));color:#fff}
+.nextme.off{opacity:.55}
+.nextme:active{transform:scale(.97)}
+.toast{position:fixed;left:50%;bottom:calc(76px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:40;padding:8px 14px;border-radius:10px;background:#000c;color:#fff;font-size:14px;font-weight:700}
+</style>
+<style>
+#mmlock{position:fixed;inset:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;background:#17141d;color:#f1ebe2;font-family:Pretendard Variable,Pretendard,system-ui,sans-serif;padding:24px}
+#mmlock form{width:100%;max-width:300px;display:flex;flex-direction:column;gap:12px;text-align:center}
+#mmlock .mm-back{position:absolute;top:14px;left:16px;color:#bdb3a6;text-decoration:none;font-size:15px}
+#mmlock .mm-ic{font-size:34px;line-height:1}
+#mmlock .mm-t{font-size:19px;font-weight:800;word-break:keep-all}
+#mmlock input{all:unset;box-sizing:border-box;width:100%;height:56px;border-radius:12px;background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.22);color:#fff;font-size:26px;letter-spacing:.45em;text-align:center;-webkit-text-security:disc;text-security:disc}
+#mmlock input:focus{border-color:#d8b46a}
+#mmlock input::placeholder{color:#8f877c;font-size:16px;letter-spacing:0}
+#mmlock button{all:unset;box-sizing:border-box;width:100%;height:52px;border-radius:12px;background:#d8b46a;color:#1b1710;font-size:17px;font-weight:800;cursor:pointer}
+#mmlock button:disabled{opacity:.55}
+#mmlock .mm-e{color:#ff8a7a;font-size:15px;min-height:20px}
+#mmlock.wait form,#mmlock.wait .mm-back{visibility:hidden}
+#mmlock.shake form{animation:mmshake .3s}
+@keyframes mmshake{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+</style>
+</head>
+<body>
+<div id="mmlock" class="wait"><a class="mm-back" href="../../">◂ 목록</a><form autocomplete="off" onsubmit="return false"><div class="mm-ic">🔒</div><div class="mm-t">괴도 에이프릴과 일곱 명의 탐정들 · 낭독 대본</div><input id="mmpw" type="tel" inputmode="numeric" pattern="[0-9]*" maxlength="16" placeholder="비밀번호" aria-label="비밀번호" autocomplete="off" enterkeyhint="go"><button type="submit" id="mmgo">열기</button><div class="mm-e" id="mmerr"></div></form></div>
+<div id="app"></div>
+<div id="priv" hidden></div>
+<div id="modal" hidden></div>
+<div id="toast" hidden></div>
+<noscript>JavaScript 필요</noscript>
+<script>'use strict';
+(function () {
+/* ===== 1. raw inflate ===== */
+function inflateRaw(d) {
+  let p = 0, b = 0, n = 0, o = new Uint8Array(Math.max(1024, d.length * 5)), ol = 0;
+  const need = k => { while (n < k) { if (p >= d.length) throw new Error('eof'); b |= d[p++] << n; n += 8; } };
+  const bits = k => { if (!k) return 0; need(k); const v = b & ((1 << k) - 1); b >>>= k; n -= k; return v; };
+  const grow = k => { if (ol + k > o.length) { let L = o.length * 2; while (L < ol + k) L *= 2; const t = new Uint8Array(L); t.set(o); o = t; } };
+  function build(lens) {
+    const count = new Uint16Array(16), offs = new Uint16Array(16), sym = new Uint16Array(lens.length);
+    for (let i = 0; i < lens.length; i++) count[lens[i]]++;
+    count[0] = 0;
+    for (let i = 1; i < 16; i++) offs[i] = offs[i - 1] + count[i - 1];
+    for (let i = 0; i < lens.length; i++) if (lens[i]) sym[offs[lens[i]]++] = i;
+    return { count, sym };
+  }
+  function dec(h) {
+    let code = 0, first = 0, index = 0;
+    for (let len = 1; len < 16; len++) {
+      code |= bits(1);
+      const c = h.count[len];
+      if (code - first < c) return h.sym[index + code - first];
+      index += c; first += c; first <<= 1; code <<= 1;
+    }
+    throw new Error('bad code');
+  }
+  const LB = [3,4,5,6,7,8,9,10,11,13,15,17,19,23,27,31,35,43,51,59,67,83,99,115,131,163,195,227,258];
+  const LE = [0,0,0,0,0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3,4,4,4,4,5,5,5,5,0];
+  const DB = [1,2,3,4,5,7,9,13,17,25,33,49,65,97,129,193,257,385,513,769,1025,1537,2049,3073,4097,6145,8193,12289,16385,24577];
+  const DE = [0,0,0,0,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13];
+  const ORD = [16,17,18,0,8,7,9,6,10,5,11,4,12,3,13,2,14,1,15];
+  let fl = null, fd = null, last = 0;
+  while (!last) {
+    last = bits(1);
+    const type = bits(2);
+    if (type === 0) {
+      b = 0; n = 0;
+      const len = d[p] | (d[p + 1] << 8); p += 4;
+      grow(len); for (let i = 0; i < len; i++) o[ol++] = d[p++];
+      continue;
+    }
+    let lh, dh;
+    if (type === 1) {
+      if (!fl) {
+        const l = new Uint8Array(288);
+        for (let i = 0; i < 144; i++) l[i] = 8; for (let i = 144; i < 256; i++) l[i] = 9;
+        for (let i = 256; i < 280; i++) l[i] = 7; for (let i = 280; i < 288; i++) l[i] = 8;
+        fl = build(l); fd = build(new Uint8Array(30).fill(5));
+      }
+      lh = fl; dh = fd;
+    } else if (type === 2) {
+      const nl = bits(5) + 257, nd = bits(5) + 1, nc = bits(4) + 4;
+      const cl = new Uint8Array(19);
+      for (let i = 0; i < nc; i++) cl[ORD[i]] = bits(3);
+      const ch = build(cl);
+      const lens = new Uint8Array(nl + nd);
+      for (let i = 0; i < nl + nd;) {
+        const s = dec(ch);
+        if (s < 16) lens[i++] = s;
+        else {
+          let rep, v = 0;
+          if (s === 16) { v = lens[i - 1]; rep = 3 + bits(2); }
+          else if (s === 17) rep = 3 + bits(3);
+          else rep = 11 + bits(7);
+          while (rep--) lens[i++] = v;
+        }
+      }
+      lh = build(lens.subarray(0, nl)); dh = build(lens.subarray(nl));
+    } else throw new Error('bad block');
+    for (;;) {
+      const s = dec(lh);
+      if (s < 256) { grow(1); o[ol++] = s; }
+      else if (s === 256) break;
+      else {
+        const li = s - 257, len = LB[li] + bits(LE[li]);
+        const di = dec(dh), dist = DB[di] + bits(DE[di]);
+        grow(len);
+        for (let i = 0; i < len; i++) { o[ol] = o[ol - dist]; ol++; }
+      }
+    }
+  }
+  return o.subarray(0, ol);
+}
+
+/* ===== 2. 암호 해제 (PBKDF2-SHA256 → AES-256-GCM, WebCrypto) ===== */
+const CFG = {"salt":"EQECEy09/U2bLNDkiVAqEg==","iter":600000,"iv":"bn3y/rjG/nF5uo0c","ct":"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","arg":"PUB"}; //CFG
+const LS = 'mmkit-k1';                       // 기기별 기억: {s: salt, k: 파생 키(raw, base64)}
+const $ = id => document.getElementById(id);
+const unb = s => { const b = atob(s), u = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u; };
+const tob = u => { let s = ''; for (let i = 0; i < u.length; i += 0x8000) s += String.fromCharCode.apply(null, u.subarray(i, i + 0x8000)); return btoa(s); };
+function lsGet() { try { const o = JSON.parse(localStorage.getItem(LS)); return o && o.s === CFG.salt && typeof o.k === 'string' ? o.k : null; } catch (e) { return null; } }
+function lsSet(k) { try { localStorage.setItem(LS, JSON.stringify({ s: CFG.salt, k })); } catch (e) { /* 기억 못 함 — 이번만 */ } }
+function lsDel() { try { localStorage.removeItem(LS); } catch (e) { /* */ } }
+async function derive(pw) {
+  const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(pw), 'PBKDF2', false, ['deriveBits']);
+  return new Uint8Array(await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: unb(CFG.salt), iterations: CFG.iter }, base, 256));
+}
+async function open(raw) {
+  const key = await crypto.subtle.importKey('raw', raw, 'AES-GCM', false, ['decrypt']);
+  const pt = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: unb(CFG.iv) }, key, unb(CFG.ct));
+  return JSON.parse(new TextDecoder('utf-8').decode(inflateRaw(new Uint8Array(pt))));
+}
+function run(P) {
+  const code = P.code, pub = P.__pub; delete P.code; delete P.__pub;
+  const lk = $('mmlock'); if (lk) lk.remove();
+  (new Function('PKG', CFG.arg, code))(P, pub);
+}
+/* ===== 3. 메뉴의 「잠금」 ===== */
+window.MMKIT = { lock() { lsDel(); location.reload(); } };
+document.addEventListener('click', e => {
+  const t = e.target && e.target.closest && e.target.closest('[data-mm="lock"]');
+  if (t) { e.preventDefault(); e.stopPropagation(); window.MMKIT.lock(); }
+}, true);
+function hookMenu() {
+  const m = $('modal'); if (!m || !window.MutationObserver) return;
+  new MutationObserver(() => {
+    const r = m.querySelector('[data-a="resetAsk"]');
+    if (!r || m.querySelector('[data-mm="lock"]')) return;
+    const b = document.createElement('button');
+    b.className = r.className.replace(/\bred\b/, '').trim(); b.setAttribute('data-mm', 'lock'); b.type = 'button';
+    b.innerHTML = r.classList.contains('li') ? '<div class="grow"><b>🔑 잠금</b></div>' : '🔑 잠금';
+    r.parentNode.insertBefore(b, r);
+  }).observe(m, { childList: true, subtree: true });
+}
+/* ===== 4. 시작 ===== */
+function showLock(msg) {
+  const lk = $('mmlock'), inp = $('mmpw'), go = $('mmgo'), err = $('mmerr');
+  lk.classList.remove('wait'); err.textContent = msg || '';
+  if (msg) { go.disabled = true; inp.disabled = true; return; }
+  let busy = false;
+  const submit = async () => {
+    const pw = inp.value.trim(); if (!pw || busy) return;
+    busy = true; go.disabled = true; go.textContent = '확인 중…'; err.textContent = '';
+    let P = null, raw = null;
+    try { raw = await derive(pw); P = await open(raw); } catch (e) { P = null; }
+    busy = false; go.disabled = false; go.textContent = '열기';
+    if (!P) {
+      err.textContent = '비밀번호 오류'; inp.value = ''; inp.focus();
+      lk.classList.remove('shake'); void lk.offsetWidth; lk.classList.add('shake');
+      return;
+    }
+    lsSet(tob(raw)); run(P);
+  };
+  go.addEventListener('click', submit);
+  inp.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); submit(); } });
+  setTimeout(() => { try { inp.focus(); } catch (e) { /* */ } }, 50);
+}
+async function boot() {
+  hookMenu();
+  if (!window.crypto || !crypto.subtle) { showLock('보안 연결(https) 필요'); return; }
+  const k = lsGet();
+  if (k) {
+    let P = null;
+    try { P = await open(unb(k)); } catch (e) { P = null; lsDel(); }
+    if (P) { run(P); return; }
+  }
+  if (window.__MMKIT_TEST_PW) {           // 시험 도구 전용(실제 비밀번호가 있어야 열림)
+    let P = null, raw = null;
+    try { raw = await derive(String(window.__MMKIT_TEST_PW)); P = await open(raw); } catch (e) { P = null; }
+    if (P) { lsSet(tob(raw)); run(P); return; }
+  }
+  showLock();
+}
+boot();
+})();
+</script>
+</body>
+</html>
