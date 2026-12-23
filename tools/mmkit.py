@@ -65,7 +65,7 @@ def unseal_html(html, pw=None):
 def esc(s): return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;")
 
 
-def build_site(out_path, *, payload, pub, arg, css, title, theme="#15110e", new_salt=False):
+def build_site(out_path, *, payload, pub, arg, css, title, theme="#15110e", new_salt=False, back="../"):
     """payload: dict holding everything secret, including payload['code'] (the app's JS).
     pub: object passed to the app as its 2nd argument (named `arg`); it is encrypted too.
     css: the app's stylesheet (UI chrome only), kept in plain text."""
@@ -79,7 +79,7 @@ def build_site(out_path, *, payload, pub, arg, css, title, theme="#15110e", new_
     js = js.replace("__CFG__", json.dumps(conf, separators=(",", ":")))
     html = open(os.path.join(HERE, "site_shell.html"), encoding="utf-8").read()
     html = (html.replace("__TITLE__", esc(title)).replace("__THEME__", theme)
-                .replace("/*__CSS__*/", css).replace("/*__JS__*/", js))
+                .replace("__BACK__", back).replace("/*__CSS__*/", css).replace("/*__JS__*/", js))
     os.makedirs(os.path.dirname(os.path.abspath(out_path)), exist_ok=True)
     open(out_path, "w", encoding="utf-8").write(html)
     print("site:", out_path, len(html.encode()), "bytes")
