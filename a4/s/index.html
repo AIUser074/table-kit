@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#0f2427">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>★ 확인</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" crossorigin="anonymous">
+<style>:root{--bg:#0f2427;--bg2:#163236;--bg3:#1f4045;--line:#2d5157;--ink:#f1ede4;--mute:#a9bcb9;--gold:#d9b862;--red:#e0705f;--grn:#5fc29a;--r:14px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Pretendard Variable,Pretendard,system-ui,sans-serif;font-size:16px;line-height:1.55;overflow-x:clip}
+body{min-height:100vh;word-break:keep-all;overflow-wrap:anywhere}
+button{all:unset;box-sizing:border-box;cursor:pointer;font:inherit;color:inherit}
+button:disabled{cursor:default;opacity:.45}
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:8px;padding:calc(8px + env(safe-area-inset-top)) 12px 8px;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .tt{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.2}
+.top .tt small{font-size:11.5px;color:var(--mute)}
+.top .tt b{font-size:19px;font-weight:800;color:var(--gold)}
+.wrap{max-width:600px;margin:0 auto;padding:14px 14px calc(40px + env(safe-area-inset-bottom))}
+.ib{display:inline-flex;align-items:center;justify-content:center;min-width:40px;height:38px;padding:0 8px;border-radius:10px;background:var(--bg3);border:1px solid var(--line);font-weight:800;font-size:15px}
+.pri{display:flex;align-items:center;justify-content:center;width:100%;height:56px;margin-top:16px;border-radius:12px;background:var(--gold);color:#1b1710;font-weight:800;font-size:17px}
+.sec{display:inline-flex;align-items:center;justify-content:center;height:46px;padding:0 16px;border-radius:12px;background:var(--bg3);border:1px solid var(--line);font-weight:700}
+.pri:active,.sec:active,.op:active{transform:scale(.98)}
+h2{margin:6px 0 4px;font-size:21px;font-weight:800}
+.hint{font-size:14px;color:var(--mute);margin:0 0 12px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.opts.three{grid-template-columns:1fr 1fr 1fr}
+.op{display:flex;align-items:center;justify-content:center;text-align:center;min-height:50px;padding:6px 10px;border-radius:12px;background:var(--bg2);border:2px solid var(--line);font-weight:700;font-size:15px;line-height:1.3}
+.op.on{border-color:var(--gold);background:color-mix(in srgb,var(--gold) 22%,var(--bg2))}
+.blk{margin:0 0 18px;padding:12px;border-radius:var(--r);background:color-mix(in srgb,var(--bg2) 60%,transparent);border:1px solid var(--line)}
+.blk .lb{font-weight:800;margin:0 0 8px;font-size:15px}
+.blk .lb small{display:block;color:var(--mute);font-weight:500;font-size:13px}
+.err{color:var(--red);font-weight:700;min-height:22px;margin-top:8px}
+.ask{display:flex;flex-direction:column;gap:10px;margin-top:8px}
+.ask input{all:unset;box-sizing:border-box;width:100%;height:58px;padding:0 16px;border-radius:12px;background:rgba(255,255,255,.07);border:1.5px solid var(--line);color:#fff;font-size:24px;letter-spacing:.3em;text-align:center;text-transform:uppercase}
+.ask input:focus{border-color:var(--gold)}
+.cool{margin-top:12px;padding:14px;border-radius:12px;background:color-mix(in srgb,var(--red) 16%,var(--bg2));text-align:center;font-weight:800;color:#ffc2b8}
+.cool b{font-size:28px;display:block;color:#fff}
+.bigstar{font-size:56px;font-weight:900;color:var(--gold);text-align:center;line-height:1;margin:6px 0 4px}
+.chs{display:grid;grid-template-columns:1fr;gap:8px;margin-top:10px}
+.chs .op{justify-content:flex-start;gap:10px;min-height:56px;font-size:17px;border-left:6px solid var(--c)}
+.st{margin:14px 0;padding:16px;border-radius:12px;background:var(--bg2);border:2px dashed var(--gold);font-size:17px;line-height:1.75}
+.st p{margin:0 0 .6em}.st ul{margin:0 0 .6em;padding-left:1.2em}
+.st .who{font-weight:800;color:var(--c);margin-bottom:6px}
+.foot{font-size:13px;color:var(--mute);text-align:center;margin-top:8px}
+</style>
+<style>
+#mmlock{position:fixed;inset:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;background:#0f2427;color:#f1ebe2;font-family:Pretendard Variable,Pretendard,system-ui,sans-serif;padding:24px}
+#mmlock form{width:100%;max-width:300px;display:flex;flex-direction:column;gap:12px;text-align:center}
+#mmlock .mm-back{position:absolute;top:14px;left:16px;color:#bdb3a6;text-decoration:none;font-size:15px}
+#mmlock .mm-ic{font-size:34px;line-height:1}
+#mmlock .mm-t{font-size:19px;font-weight:800;word-break:keep-all}
+#mmlock input{all:unset;box-sizing:border-box;width:100%;height:56px;border-radius:12px;background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.22);color:#fff;font-size:26px;letter-spacing:.45em;text-align:center;-webkit-text-security:disc;text-security:disc}
+#mmlock input:focus{border-color:#d8b46a}
+#mmlock input::placeholder{color:#8f877c;font-size:16px;letter-spacing:0}
+#mmlock button{all:unset;box-sizing:border-box;width:100%;height:52px;border-radius:12px;background:#d8b46a;color:#1b1710;font-size:17px;font-weight:800;cursor:pointer}
+#mmlock button:disabled{opacity:.55}
+#mmlock .mm-e{color:#ff8a7a;font-size:15px;min-height:20px}
+#mmlock.wait form,#mmlock.wait .mm-back{visibility:hidden}
+#mmlock.shake form{animation:mmshake .3s}
+@keyframes mmshake{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+</style>
+</head>
+<body>
+<div id="mmlock" class="wait"><a class="mm-back" href="../../">◂ 목록</a><form autocomplete="off" onsubmit="return false"><div class="mm-ic">🔒</div><div class="mm-t">★ 확인</div><input id="mmpw" type="tel" inputmode="numeric" pattern="[0-9]*" maxlength="16" placeholder="비밀번호" aria-label="비밀번호" autocomplete="off" enterkeyhint="go"><button type="submit" id="mmgo">열기</button><div class="mm-e" id="mmerr"></div></form></div>
+<div id="app"></div>
+<div id="priv" hidden></div>
+<div id="modal" hidden></div>
+<div id="toast" hidden></div>
+<noscript>JavaScript 필요</noscript>
+<script>'use strict';
+(function () {
+/* ===== 1. raw inflate ===== */
+function inflateRaw(d) {
+  let p = 0, b = 0, n = 0, o = new Uint8Array(Math.max(1024, d.length * 5)), ol = 0;
+  const need = k => { while (n < k) { if (p >= d.length) throw new Error('eof'); b |= d[p++] << n; n += 8; } };
+  const bits = k => { if (!k) return 0; need(k); const v = b & ((1 << k) - 1); b >>>= k; n -= k; return v; };
+  const grow = k => { if (ol + k > o.length) { let L = o.length * 2; while (L < ol + k) L *= 2; const t = new Uint8Array(L); t.set(o); o = t; } };
+  function build(lens) {
+    const count = new Uint16Array(16), offs = new Uint16Array(16), sym = new Uint16Array(lens.length);
+    for (let i = 0; i < lens.length; i++) count[lens[i]]++;
+    count[0] = 0;
+    for (let i = 1; i < 16; i++) offs[i] = offs[i - 1] + count[i - 1];
+    for (let i = 0; i < lens.length; i++) if (lens[i]) sym[offs[lens[i]]++] = i;
+    return { count, sym };
+  }
+  function dec(h) {
+    let code = 0, first = 0, index = 0;
+    for (let len = 1; len < 16; len++) {
+      code |= bits(1);
+      const c = h.count[len];
+      if (code - first < c) return h.sym[index + code - first];
+      index += c; first += c; first <<= 1; code <<= 1;
+    }
+    throw new Error('bad code');
+  }
+  const LB = [3,4,5,6,7,8,9,10,11,13,15,17,19,23,27,31,35,43,51,59,67,83,99,115,131,163,195,227,258];
+  const LE = [0,0,0,0,0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3,4,4,4,4,5,5,5,5,0];
+  const DB = [1,2,3,4,5,7,9,13,17,25,33,49,65,97,129,193,257,385,513,769,1025,1537,2049,3073,4097,6145,8193,12289,16385,24577];
+  const DE = [0,0,0,0,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13];
+  const ORD = [16,17,18,0,8,7,9,6,10,5,11,4,12,3,13,2,14,1,15];
+  let fl = null, fd = null, last = 0;
+  while (!last) {
+    last = bits(1);
+    const type = bits(2);
+    if (type === 0) {
+      b = 0; n = 0;
+      const len = d[p] | (d[p + 1] << 8); p += 4;
+      grow(len); for (let i = 0; i < len; i++) o[ol++] = d[p++];
+      continue;
+    }
+    let lh, dh;
+    if (type === 1) {
+      if (!fl) {
+        const l = new Uint8Array(288);
+        for (let i = 0; i < 144; i++) l[i] = 8; for (let i = 144; i < 256; i++) l[i] = 9;
+        for (let i = 256; i < 280; i++) l[i] = 7; for (let i = 280; i < 288; i++) l[i] = 8;
+        fl = build(l); fd = build(new Uint8Array(30).fill(5));
+      }
+      lh = fl; dh = fd;
+    } else if (type === 2) {
+      const nl = bits(5) + 257, nd = bits(5) + 1, nc = bits(4) + 4;
+      const cl = new Uint8Array(19);
+      for (let i = 0; i < nc; i++) cl[ORD[i]] = bits(3);
+      const ch = build(cl);
+      const lens = new Uint8Array(nl + nd);
+      for (let i = 0; i < nl + nd;) {
+        const s = dec(ch);
+        if (s < 16) lens[i++] = s;
+        else {
+          let rep, v = 0;
+          if (s === 16) { v = lens[i - 1]; rep = 3 + bits(2); }
+          else if (s === 17) rep = 3 + bits(3);
+          else rep = 11 + bits(7);
+          while (rep--) lens[i++] = v;
+        }
+      }
+      lh = build(lens.subarray(0, nl)); dh = build(lens.subarray(nl));
+    } else throw new Error('bad block');
+    for (;;) {
+      const s = dec(lh);
+      if (s < 256) { grow(1); o[ol++] = s; }
+      else if (s === 256) break;
+      else {
+        const li = s - 257, len = LB[li] + bits(LE[li]);
+        const di = dec(dh), dist = DB[di] + bits(DE[di]);
+        grow(len);
+        for (let i = 0; i < len; i++) { o[ol] = o[ol - dist]; ol++; }
+      }
+    }
+  }
+  return o.subarray(0, ol);
+}
+
+/* ===== 2. 암호 해제 (PBKDF2-SHA256 → AES-256-GCM, WebCrypto) ===== */
+const CFG = {"salt":"EQECEy09/U2bLNDkiVAqEg==","iter":600000,"iv":"leXqbgWdOERM8jKf","ct":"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","arg":"PUB"}; //CFG
+const LS = 'mmkit-k1';                       // 기기별 기억: {s: salt, k: 파생 키(raw, base64)}
+const $ = id => document.getElementById(id);
+const unb = s => { const b = atob(s), u = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u; };
+const tob = u => { let s = ''; for (let i = 0; i < u.length; i += 0x8000) s += String.fromCharCode.apply(null, u.subarray(i, i + 0x8000)); return btoa(s); };
+function lsGet() { try { const o = JSON.parse(localStorage.getItem(LS)); return o && o.s === CFG.salt && typeof o.k === 'string' ? o.k : null; } catch (e) { return null; } }
+function lsSet(k) { try { localStorage.setItem(LS, JSON.stringify({ s: CFG.salt, k })); } catch (e) { /* 기억 못 함 — 이번만 */ } }
+function lsDel() { try { localStorage.removeItem(LS); } catch (e) { /* */ } }
+async function derive(pw) {
+  const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(pw), 'PBKDF2', false, ['deriveBits']);
+  return new Uint8Array(await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: unb(CFG.salt), iterations: CFG.iter }, base, 256));
+}
+async function open(raw) {
+  const key = await crypto.subtle.importKey('raw', raw, 'AES-GCM', false, ['decrypt']);
+  const pt = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: unb(CFG.iv) }, key, unb(CFG.ct));
+  return JSON.parse(new TextDecoder('utf-8').decode(inflateRaw(new Uint8Array(pt))));
+}
+function run(P) {
+  const code = P.code, pub = P.__pub; delete P.code; delete P.__pub;
+  const lk = $('mmlock'); if (lk) lk.remove();
+  (new Function('PKG', CFG.arg, code))(P, pub);
+}
+/* ===== 3. 메뉴의 「잠금」 ===== */
+window.MMKIT = { lock() { lsDel(); location.reload(); } };
+document.addEventListener('click', e => {
+  const t = e.target && e.target.closest && e.target.closest('[data-mm="lock"]');
+  if (t) { e.preventDefault(); e.stopPropagation(); window.MMKIT.lock(); }
+}, true);
+function hookMenu() {
+  const m = $('modal'); if (!m || !window.MutationObserver) return;
+  new MutationObserver(() => {
+    const r = m.querySelector('[data-a="resetAsk"]');
+    if (!r || m.querySelector('[data-mm="lock"]')) return;
+    const b = document.createElement('button');
+    b.className = r.className.replace(/\bred\b/, '').trim(); b.setAttribute('data-mm', 'lock'); b.type = 'button';
+    b.innerHTML = r.classList.contains('li') ? '<div class="grow"><b>🔑 잠금</b></div>' : '🔑 잠금';
+    r.parentNode.insertBefore(b, r);
+  }).observe(m, { childList: true, subtree: true });
+}
+/* ===== 4. 시작 ===== */
+function showLock(msg) {
+  const lk = $('mmlock'), inp = $('mmpw'), go = $('mmgo'), err = $('mmerr');
+  lk.classList.remove('wait'); err.textContent = msg || '';
+  if (msg) { go.disabled = true; inp.disabled = true; return; }
+  let busy = false;
+  const submit = async () => {
+    const pw = inp.value.trim(); if (!pw || busy) return;
+    busy = true; go.disabled = true; go.textContent = '확인 중…'; err.textContent = '';
+    let P = null, raw = null;
+    try { raw = await derive(pw); P = await open(raw); } catch (e) { P = null; }
+    busy = false; go.disabled = false; go.textContent = '열기';
+    if (!P) {
+      err.textContent = '비밀번호 오류'; inp.value = ''; inp.focus();
+      lk.classList.remove('shake'); void lk.offsetWidth; lk.classList.add('shake');
+      return;
+    }
+    lsSet(tob(raw)); run(P);
+  };
+  go.addEventListener('click', submit);
+  inp.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); submit(); } });
+  setTimeout(() => { try { inp.focus(); } catch (e) { /* */ } }, 50);
+}
+async function boot() {
+  hookMenu();
+  if (!window.crypto || !crypto.subtle) { showLock('보안 연결(https) 필요'); return; }
+  const k = lsGet();
+  if (k) {
+    let P = null;
+    try { P = await open(unb(k)); } catch (e) { P = null; lsDel(); }
+    if (P) { run(P); return; }
+  }
+  if (window.__MMKIT_TEST_PW) {           // 시험 도구 전용(실제 비밀번호가 있어야 열림)
+    let P = null, raw = null;
+    try { raw = await derive(String(window.__MMKIT_TEST_PW)); P = await open(raw); } catch (e) { P = null; }
+    if (P) { lsSet(tob(raw)); run(P); return; }
+  }
+  showLock();
+}
+boot();
+})();
+</script>
+</body>
+</html>
