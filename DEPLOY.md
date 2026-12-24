@@ -7,6 +7,7 @@ GitHub Pages: `main` 브랜치 루트 → https://aiuser074.github.io/table-kit/
 - `a1/`, `a2/` … — 앱 한 개씩 (`aN/index.html` 한 파일)
 - `a1/r/`, `a2/r/` … — 낭독 대본 허브(`aN/r/index.html`). 목록(index.html)에 링크하지 않는다 — 설정서 뒤 「낭독 대본」 QR 1개로만 들어온다.
 - `a3/` 괴도 에이프릴 — `a3/` = 도라쿠 역 조회 앱(목록에 링크 없음, 설정서 QR로만), `a3/e/` = 엔딩 리더 + 점수, `a3/r/` = 도입 낭독. 목록 A3 카드에는 「엔딩」·「낭독」 두 링크만.
+- `a4/` 소녀는 S에 빠진다 — `a4/e/` = 엔딩 리더 + 채점(목록 A4 카드에 「엔딩」 링크), `a4/c/` = 코드 입력(목록에 링크 없음, 카드 QR로만). 빌드 `python3 -I /home/claude/shojo/web/build.py`, 시험 `python3 /home/claude/shojo/web/test/test_a4.py`
 - `kit.json` — 사이트 공용 salt · PBKDF2 반복 수 (공개 정보)
 - `tools/` — 빌드 도구 (`mmkit.py`, `site_loader.js`, `site_shell.html`, `inflate.js`, 낭독 허브 `mmhub.py` · `hub.js` · `hub.css`)
 - `robots.txt`, `.nojekyll`
